@@ -1,0 +1,15 @@
+
+# Maven build output
+target/
+
+# IntelliJ IDEA
+.idea/
+
+# Smart Tomcat local configuration
+.smarttomcat/
+
+# Compiled Java files
+*.class
+
+# Local environment and secrets
+.env
